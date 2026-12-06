@@ -531,7 +531,7 @@ footer a:hover{text-decoration:underline}
   const views = [...document.querySelectorAll('.view')];
   const links = [...document.querySelectorAll('nav a')];
   const show = () => {
-    const h = (location.hash||'#accueil').slice(1);
+    const h = location.hash ? location.hash.slice(1) : (location.search.length > 1 ? 'candidats' : 'accueil');
     const fromJarvi = !location.hash && location.search.length > 1;
     const name = views.some(v=>v.dataset.view===h) ? h : (h==='rappel' ? 'contact' : (fromJarvi ? 'candidats' : 'accueil'));
     views.forEach(v=>v.hidden = v.dataset.view!==name);
