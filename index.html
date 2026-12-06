@@ -276,6 +276,66 @@ nav a[aria-current=page]{background:var(--gold);color:#14213d}
     </div>
   </div></div>
 
+  <style>
+  .conv{background:var(--navy);color:#fff}
+  .conv .wrap{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(24px,5vw,64px);align-items:center}
+  .conv h2{color:#fff;margin:0}
+  .conv p{color:#d3dbec;font-size:17px;margin:0 0 14px}
+  .conv p:last-child{margin:0;color:#fff;font-weight:600}
+  .conv .mark{display:block;width:56px;height:3px;background:var(--pink);margin-bottom:22px;border-radius:2px}
+  .fiches{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px;margin-top:26px;align-items:start}
+  .fiche{background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden}
+  .fiche summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:12px;padding:20px 22px;font-family:"Playfair Display",Georgia,serif;font-size:20px;font-weight:600}
+  .fiche summary::-webkit-details-marker{display:none}
+  .plus{width:28px;height:28px;border-radius:50%;background:var(--pinksoft);position:relative;flex:none}
+  .plus::before,.plus::after{content:"";position:absolute;left:50%;top:50%;width:12px;height:2px;background:var(--ink);transform:translate(-50%,-50%)}
+  .plus::after{transform:translate(-50%,-50%) rotate(90deg);transition:transform .2s}
+  .fiche[open] .plus::after{transform:translate(-50%,-50%) rotate(0)}
+  .fiche-body{padding:0 22px 22px}
+  .fiche-body .role{color:var(--soft);margin-bottom:6px}
+  .fiche-body h4{margin:16px 0 8px;font-size:15px}
+  .fiche-body ul{margin:0;padding-left:1.1em;color:var(--soft);font-size:15px;display:grid;gap:4px}
+  .fiche-body p{font-size:15px}
+  .lnk{font-weight:700;color:var(--gold2);text-decoration:none}
+  @media(max-width:760px){.conv .wrap,.fiches{grid-template-columns:minmax(0,1fr)}}
+  </style>
+  <div class="band conv"><div class="wrap">
+    <div><span class="mark"></span><h2>Lever tous les doutes avant de s'engager</h2></div>
+    <div>
+      <p>Un recrutement se joue souvent sur le bon rythme de décision. Aller trop vite, c'est s'engager malgré un flou ou des signaux d'alerte, en voulant se convaincre que c'est le bon profil.</p>
+      <p>Aller trop lentement, c'est laisser partir un excellent candidat, disponible rapidement, qui ne restera pas longtemps sur le marché.</p>
+      <p>Mon rôle : vous aider à lever chaque doute, pour décider au bon moment et en confiance, de votre côté comme de celui du candidat.</p>
+    </div>
+  </div></div>
+
+  <div class="band" id="metiers"><div class="wrap">
+    <h2>Les métiers que je recrute</h2>
+    <p class="muted">Pour chaque poste, ce que je vérifie chez un candidat et les pièges à éviter.</p>
+    <div class="fiches">
+      <details class="fiche"><summary><span>Gestionnaire de paie</span><span class="plus" aria-hidden="true"></span></summary>
+        <div class="fiche-body"><p class="role">Fiabilise la paie et les déclarations sociales chaque mois. C'est aussi le premier interlocuteur des salariés sur leur bulletin.</p><h4>Ce que je vérifie</h4><ul><li>Le cycle complet de paie : entrées, sorties, absences, arrêts maladie, soldes de tout compte</li><li>La DSN et les déclarations sociales</li><li>Les conventions collectives pratiquées et le volume de bulletins</li><li>Les logiciels de paie utilisés</li><li>La rigueur, la discrétion et le sens du service auprès des salariés</li></ul><h4>Le piège à éviter</h4><p>Confondre un profil de cabinet, habitué à gérer de nombreux dossiers, avec un profil d'entreprise, attendu aussi sur la relation salariés et l'administration du personnel. Les deux métiers sont proches, mais pas identiques.</p><a class="lnk book" href="#contact">Parlons de votre recrutement</a></div>
+      </details>
+      <details class="fiche"><summary><span>Comptable</span><span class="plus" aria-hidden="true"></span></summary>
+        <div class="fiche-body"><p class="role">Tient la comptabilité et fiabilise les chiffres sur lesquels la direction s'appuie pour décider.</p><h4>Ce que je vérifie</h4><ul><li>Le périmètre réel : saisie, rapprochements bancaires, déclarations de TVA, travaux de clôture, préparation du bilan</li><li>Les logiciels comptables et l'ERP maîtrisés</li><li>Le degré d'autonomie</li><li>L'organisation en période de clôture</li><li>La qualité des échanges avec l'expert-comptable et les équipes</li></ul><h4>Le piège à éviter</h4><p>Recruter sur l'intitulé « comptable » sans vérifier jusqu'où va réellement la personne. Entre la saisie et la préparation du bilan, il y a tout un monde.</p><a class="lnk book" href="#contact">Parlons de votre recrutement</a></div>
+      </details>
+      <details class="fiche"><summary><span>Contrôleur de gestion</span><span class="plus" aria-hidden="true"></span></summary>
+        <div class="fiche-body"><p class="role">Éclaire les décisions de la direction : budgets, prévisions, reporting et analyse des écarts.</p><h4>Ce que je vérifie</h4><ul><li>La construction des budgets et des prévisions</li><li>Le reporting et le choix des indicateurs</li><li>La maîtrise d'Excel et des outils de reporting</li><li>La capacité à rendre les chiffres compréhensibles pour les opérationnels</li><li>La curiosité pour le métier de l'entreprise</li></ul><h4>Le piège à éviter</h4><p>Choisir un excellent technicien qui ne sait pas faire passer ses analyses auprès des équipes. Un contrôleur de gestion utile est écouté.</p><a class="lnk book" href="#contact">Parlons de votre recrutement</a></div>
+      </details>
+      <details class="fiche"><summary><span>Chargé d'administration du personnel</span><span class="plus" aria-hidden="true"></span></summary>
+        <div class="fiche-body"><p class="role">Gère le dossier administratif des salariés, de l'embauche jusqu'au départ.</p><h4>Ce que je vérifie</h4><ul><li>Les contrats, avenants et formalités d'embauche</li><li>Le suivi des absences, des congés et des visites médicales</li><li>La connaissance du droit du travail au quotidien</li><li>La rigueur et la confidentialité</li><li>La relation avec les salariés et les managers</li></ul><h4>Le piège à éviter</h4><p>Sous-estimer ce poste, alors que la conformité de l'entreprise en dépend directement.</p><a class="lnk book" href="#contact">Parlons de votre recrutement</a></div>
+      </details>
+      <details class="fiche"><summary><span>Chargé de recrutement</span><span class="plus" aria-hidden="true"></span></summary>
+        <div class="fiche-body"><p class="role">Trouve et attire les bons candidats, et fait vivre le processus de recrutement avec les managers.</p><h4>Ce que je vérifie</h4><ul><li>Les méthodes de recherche et les canaux maîtrisés</li><li>La qualité de l'entretien et de l'évaluation</li><li>La relation avec les managers</li><li>Le type et le volume de postes déjà recrutés</li><li>La capacité à représenter l'entreprise auprès des candidats</li></ul><h4>Le piège à éviter</h4><p>Regarder le nombre de recrutements passés plutôt que leur qualité, et la fidélité des personnes recrutées.</p><a class="lnk book" href="#contact">Parlons de votre recrutement</a></div>
+      </details>
+      <details class="fiche"><summary><span>DAF / RAF</span><span class="plus" aria-hidden="true"></span></summary>
+        <div class="fiche-body"><p class="role">Pilote les finances de l'entreprise et devient le bras droit du dirigeant.</p><h4>Ce que je vérifie</h4><ul><li>Une expérience dans une entreprise de taille et de stade comparables</li><li>Le pilotage de la trésorerie, des relations bancaires et des financements</li><li>La structuration des process et des outils</li><li>Le management d'équipe</li><li>La posture de conseil auprès du dirigeant</li></ul><h4>Le piège à éviter</h4><p>Recruter un profil de grand groupe dans une PME qui a besoin d'un profil polyvalent et opérationnel, ou l'inverse.</p><a class="lnk book" href="#contact">Parlons de votre recrutement</a></div>
+      </details>
+      <details class="fiche"><summary><span>DRH / RRH</span><span class="plus" aria-hidden="true"></span></summary>
+        <div class="fiche-body"><p class="role">Porte la politique RH, accompagne la croissance de l'entreprise et le dialogue social.</p><h4>Ce que je vérifie</h4><ul><li>L'expérience des seuils d'effectif et des instances représentatives</li><li>Le droit social et les relations sociales</li><li>Le recrutement, le développement des compétences et la fidélisation</li><li>La posture face au dirigeant et aux managers</li><li>L'adéquation avec la culture de l'entreprise</li></ul><h4>Le piège à éviter</h4><p>Choisir un profil très administratif quand l'entreprise a besoin d'accompagner une transformation, ou l'inverse.</p><a class="lnk book" href="#contact">Parlons de votre recrutement</a></div>
+      </details>
+    </div>
+  </div></div>
+
   <div class="band" style="background:var(--sand)"><div class="wrap">
     <h2>Comment je travaille</h2>
     <ol class="steps">
