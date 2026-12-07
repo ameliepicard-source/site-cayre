@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://cayre-recrutement.fr/sitemap.xml
