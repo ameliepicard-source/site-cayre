@@ -408,14 +408,57 @@ body .jarvi .jarvi-action-button,body .jarvi .jarvi-secondary-button{border-radi
 @media(max-width:700px){.about{grid-template-columns:minmax(0,1fr)}.photo{max-width:300px}}
 </style>
 <section class="view" id="v-a-propos" data-view="a-propos" hidden>
+  <style>
+  .role-line{color:var(--gold2);font-weight:600;margin:-6px 0 18px}
+  .tl{list-style:none;margin:26px 0 0;padding:0;position:relative}
+  .tl::before{content:"";position:absolute;left:7px;top:6px;bottom:6px;width:2px;background:var(--line)}
+  .tl li{position:relative;padding:0 0 22px 34px}
+  .tl li::before{content:"";position:absolute;left:0;top:5px;width:16px;height:16px;border-radius:50%;background:var(--bg);border:3px solid var(--pink)}
+  .tl li:first-child::before{background:var(--gold);border-color:var(--gold)}
+  .tl .yr{display:block;font-weight:700;font-size:14px;color:var(--gold2)}
+  .tl b{display:block;font-size:17px}
+  .tl span.d{color:var(--soft);font-size:15px}
+  .about2{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(24px,5vw,56px);align-items:start}
+  .princ{background:var(--navy);color:#fff;border-radius:20px;padding:28px}
+  .princ h2{color:#fff}
+  .princ ul{list-style:none;margin:0;padding:0;display:grid;gap:16px}
+  .princ li b{display:block;font-family:"Playfair Display",Georgia,serif;font-size:19px;font-weight:600;color:#fff}
+  .princ li span{color:#d3dbec;font-size:15px}
+  @media(max-width:760px){.about2{grid-template-columns:minmax(0,1fr)}}
+  </style>
   <div class="band"><div class="wrap about">
     <img class="photo" src="photo.jpg" alt="Amélie Picard, CayRE Executive" width="665" height="831">
     <div>
       <h1>Amélie Picard</h1>
-      <p style="font-size:18px">Plus de 15 ans d'expérience en ressources humaines et en recrutement. Je connais les métiers de la finance et des RH de l'intérieur, et j'ai recruté à de nombreuses reprises sur ces fonctions.</p>
-      <p class="muted">Mon rôle : comprendre vite votre besoin, vous présenter des candidats qui y répondent vraiment, et m'assurer que l'intégration se passe bien.</p>
-      <ul class="facts"><li>15 ans d'expérience RH</li><li>Finance et RH</li><li>Île-de-France et France</li></ul>
+      <p class="role-line">Fondatrice de CayRE Executive</p>
+      <p style="font-size:18px">Plus de 15 ans dans le recrutement et les ressources humaines, en société de conseil comme en entreprise. J'ai recruté des profils techniques, des cadres et des postes de direction, créé et dirigé une cellule de recrutement, piloté des missions RH et accompagné la mobilité interne.</p>
+      <p class="muted">Ce parcours m'a appris à comprendre vite ce dont une entreprise a besoin, et à repérer les candidats qui s'y intégreront vraiment.</p>
+      <ul class="facts"><li>15 ans d'expérience</li><li>Finance et RH</li><li>Île-de-France et France</li></ul>
       <a class="btn btn-line" id="linkedin" href="https://www.linkedin.com/" hidden>Voir mon profil LinkedIn</a>
+    </div>
+  </div></div>
+  <div class="band" style="background:var(--sand)"><div class="wrap about2">
+    <div>
+      <h2>Mon parcours</h2>
+      <ol class="tl">
+        <li><span class="yr">Depuis 2024</span><b>Fondatrice de CayRE</b><span class="d">Recrutement Finance et RH avec CayRE Executive.</span></li>
+        <li><span class="yr">2022 – 2024</span><b>Responsable recrutement et relations écoles</b><span class="d">Groupe de construction. Création et direction d'une cellule recrutement, recrutement de profils techniques et de postes de direction.</span></li>
+        <li><span class="yr">2019 – 2022</span><b>Responsable recrutement cadres adjointe et référente mobilité</b><span class="d">Grand groupe du BTP. Recrutement de cadres pour plusieurs entités et pour de grands projets d'infrastructure.</span></li>
+        <li><span class="yr">2018 – 2019</span><b>Responsable recrutement et missions RH</b><span class="d">Filiale d'un grand groupe. Processus de recrutement, fiches de poste, grille des salaires, suivi RH d'une entité.</span></li>
+        <li><span class="yr">2017 – 2018</span><b>Chargée de recrutement et marque employeur</b><span class="d">Société d'ingénierie. Management de deux chargés de recrutement.</span></li>
+        <li><span class="yr">2012 – 2017</span><b>Chargée de recrutement, puis ingénieure d'affaires</b><span class="d">Société de conseil en ingénierie. Recrutement et management de consultants, relation client.</span></li>
+        <li><span class="yr">Formation</span><b>Gestion des ressources humaines</b><span class="d">OMNES Education.</span></li>
+      </ol>
+    </div>
+    <div class="princ">
+      <h2>Ma façon de travailler</h2>
+      <ul>
+        <li><b>Comprendre le besoin réel</b><span>Au-delà de la fiche de poste.</span></li>
+        <li><b>Lever tous les doutes</b><span>Avant de s'engager, côté entreprise comme côté candidat.</span></li>
+        <li><b>Vérifier l'envie de travailler ensemble</b><span>Essentielle, surtout pour un bras droit.</span></li>
+        <li><b>Suivre l'intégration</b><span>Après la prise de poste, avec vous et avec le candidat.</span></li>
+      </ul>
+      <p style="margin:22px 0 0"><a class="btn btn-gold book" href="#contact">Réserver un échange de 20 minutes</a></p>
     </div>
   </div></div>
 </section>
